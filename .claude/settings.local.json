@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"\" \"c:/Users/Usuario/Documents/GitHub/web_agencia/index.html\")",
+      "Bash(start \"\" \"c:/Users/Usuario/Documents/GitHub/web_agencia/whatsapp-bot.html\")"
+    ]
+  }
+}

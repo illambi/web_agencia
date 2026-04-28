@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automatización con IA para empresas que quieren crecer</title>
+  <meta name="description" content="Automatizamos las tareas repetitivas de tu empresa con IA, aumentamos la eficiencia de tu equipo y te liberamos para enfocarte en los clientes, inversores y socios que hacen crecer tu negocio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="visuals.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+      <ul class="nav__links">
+        <li><a href="#problemas">Para quién</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn--primary nav__cta">Automatizá tu empresa</a>
+      <button class="nav__toggle" aria-label="Menú" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#problemas">Para quién</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#contacto" class="btn btn--primary">Automatizá tu empresa</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+      <div class="hero__badge">
+        <span class="pulse"></span>
+        Automatización con IA para empresas que quieren crecer
+      </div>
+      <h1 class="hero__title">
+        Hacéla corta.<br />
+        Recuperá <span class="gradient-text">tiempo.</span>
+      </h1>
+      <p class="hero__subtitle">
+        Implementamos automatizaciones con IA que eliminan el trabajo repetitivo,
+        multiplican la eficiencia de tu equipo y te devuelven el tiempo para enfocarte
+        en tus clientes, inversores y socios.
+      </p>
+      <div class="hero__props">
+        <div class="hero__prop">
+          <span class="hero__prop-icon">⏱️</span>
+          <span>Cero tiempo perdido en tareas manuales</span>
+        </div>
+        <div class="hero__prop">
+          <span class="hero__prop-icon">🚀</span>
+          <span>Eficiencia inmediata en tus procesos</span>
+        </div>
+        <div class="hero__prop">
+          <span class="hero__prop-icon">🎯</span>
+          <span>Enfoque total en clientes reales</span>
+        </div>
+      </div>
+      <div class="hero__actions">
+        <a href="#contacto" class="btn btn--primary btn--lg">Quiero automatizar mi empresa</a>
+        <a href="#proceso" class="btn btn--ghost btn--lg">Ver cómo funciona</a>
+      </div>
+      </div><!-- /hero__text -->
+
+      <!-- DASHBOARD MOCKUP -->
+      <div class="hero__visual">
+        <div style="position:relative; padding: 40px 60px 40px 24px;">
+          <div class="dashboard">
+            <div class="dashboard__bar">
+              <div class="dashboard__dots">
+                <div class="dashboard__dot"></div>
+                <div class="dashboard__dot"></div>
+                <div class="dashboard__dot"></div>
+              </div>
+              <span class="dashboard__title">Panel de automatización</span>
+            </div>
+            <div class="dashboard__body">
+              <div class="dashboard__metrics">
+                <div class="d-metric d-metric--purple">
+                  <span class="d-metric__icon">⚡</span>
+                  <span class="d-metric__number count-up" data-target="2847">0</span>
+                  <span class="d-metric__label">Tareas automatizadas</span>
+                  <span class="d-metric__change">↑ +124 hoy</span>
+                </div>
+                <div class="d-metric d-metric--green">
+                  <span class="d-metric__icon">⏱</span>
+                  <span class="d-metric__number count-up" data-target="340">0</span>
+                  <span class="d-metric__label">Horas ahorradas</span>
+                  <span class="d-metric__change">↑ este mes</span>
+                </div>
+                <div class="d-metric d-metric--cyan">
+                  <span class="d-metric__icon">🎯</span>
+                  <span class="d-metric__number count-up" data-target="98">0</span>
+                  <span class="d-metric__label">% sin errores</span>
+                  <span class="d-metric__change">↑ precisión</span>
+                </div>
+                <div class="d-metric d-metric--amber">
+                  <span class="d-metric__icon">💰</span>
+                  <span class="d-metric__number count-up" data-target="12">0</span>
+                  <span class="d-metric__label">ROI estimado</span>
+                  <span class="d-metric__change">↑ x veces</span>
+                </div>
+              </div>
+              <div class="dashboard__flow">
+                <div class="dashboard__flow-title">Flujo activo — Atención por WhatsApp</div>
+                <div class="flow">
+                  <div class="flow-node">
+                    <div class="flow-node__icon flow-node__icon--green">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <div class="flow-node__label">WhatsApp<br/>entrante</div>
+                  </div>
+                  <div class="flow-arrow">›</div>
+                  <div class="flow-node">
+                    <div class="flow-node__icon flow-node__icon--cyan">🤖</div>
+                    <div class="flow-node__label">Agente IA<br/>responde</div>
+                  </div>
+                  <div class="flow-arrow">›</div>
+                  <div class="flow-node">
+                    <div class="flow-node__icon flow-node__icon--sheets">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="3" fill="#0F9D58"/><rect x="4" y="6" width="16" height="2" rx="1" fill="white" fill-opacity="0.9"/><rect x="4" y="10" width="16" height="2" rx="1" fill="white" fill-opacity="0.7"/><rect x="4" y="14" width="10" height="2" rx="1" fill="white" fill-opacity="0.7"/><rect x="4" y="18" width="7" height="2" rx="1" fill="white" fill-opacity="0.5"/></svg>
+                    </div>
+                    <div class="flow-node__label">Consulta<br/>registrada</div>
+                  </div>
+                  <div class="flow-arrow">›</div>
+                  <div class="flow-node">
+                    <div class="flow-node__icon flow-node__icon--amber">🎉</div>
+                    <div class="flow-node__label">Venta<br/>confirmada</div>
+                  </div>
+                </div>
+              </div>
+              <div class="dashboard__processes">
+                <div class="d-process">
+                  <div class="d-process__status d-process__status--active"></div>
+                  <span class="d-process__name">Respuestas automáticas de WhatsApp</span>
+                  <span class="d-process__count">+67</span>
+                </div>
+                <div class="d-process">
+                  <div class="d-process__status d-process__status--active"></div>
+                  <span class="d-process__name">Registro de llamadas</span>
+                  <span class="d-process__count">+23</span>
+                </div>
+                <div class="d-process">
+                  <div class="d-process__status d-process__status--active"></div>
+                  <span class="d-process__name">Ventas confirmadas</span>
+                  <span class="d-process__count">+12</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating badges -->
+          <div class="dashboard__badge-saved">
+            <span class="badge__icon">🕐</span>
+            <div class="badge__text">
+              <span class="badge__number">340 hs</span>
+              <span class="badge__label">ahorradas este mes</span>
+            </div>
+          </div>
+          <div class="dashboard__badge-live">
+            <span class="pulse"></span>
+            3 flujos activos ahora
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS — full width, fuera del grid -->
+      <div class="hero__stats hero__stats--fullwidth">
+        <div class="stat">
+          <span class="stat__number">80%</span>
+          <span class="stat__label">Menos tiempo en tareas repetitivas</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number">3x</span>
+          <span class="stat__label">Más eficiencia de equipo</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number">100%</span>
+          <span class="stat__label">Enfoque en clientes y negocio</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="problems" id="problemas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Para quién</p>
+        <h2 class="section-title">¿Te suena familiar alguno de estos problemas?</h2>
+        <p class="section-subtitle">
+          Estos tres frenos operativos son los que más afectan a las empresas en crecimiento.
+          Y los tres tienen solución con automatización e IA.<br/><br/>
+          <strong>Hacé este mini test para verificar si nuestro servicio puede ayudarte hoy a potenciar tu empresa.</strong>
+        </p>
+      </div>
+      <div class="problems__grid">
+        <div class="problem-card">
+          <div class="problem-card__icon">⏳</div>
+          <h3>Horas que se van en tareas repetitivas</h3>
+          <p>Responder consultas, copiar datos, enviar recordatorios, llenar formularios, generar reportes. Trabajo que consume tiempo real sin generar valor real.</p>
+          <label class="problem-card__check">
+            <input type="checkbox" id="prob1" />
+            <span class="problem-card__check-box"></span>
+            <span class="problem-card__check-label">Sí, esto me pasa</span>
+          </label>
+          <div class="problem-card__msg" id="msg1">
+            <span>⏱️</span> Necesito recuperar tiempo
+          </div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-card__icon">🔋</div>
+          <h3>Un equipo brillante gastado en lo operativo</h3>
+          <p>Tu gente tiene talento, experiencia y potencial. Pero lo consume en lo urgente y mecánico, sin margen para innovar, mejorar o crecer.</p>
+          <label class="problem-card__check">
+            <input type="checkbox" id="prob2" />
+            <span class="problem-card__check-box"></span>
+            <span class="problem-card__check-label">Esto es nuestro día a día</span>
+          </label>
+          <div class="problem-card__msg" id="msg2">
+            <span>🤖</span> Necesito automatizar procesos
+          </div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-card__icon">🎯</div>
+          <h3>Sin tiempo para hacer crecer tu negocio</h3>
+          <p>Clientes que esperan atención, inversores que piden resultados, socios que necesitan respuestas. Todo queda relegado por la operación diaria.</p>
+          <label class="problem-card__check">
+            <input type="checkbox" id="prob3" />
+            <span class="problem-card__check-box"></span>
+            <span class="problem-card__check-label">El árbol nos tapa el bosque</span>
+          </label>
+          <div class="problem-card__msg" id="msg3">
+            <span>🧠</span> Necesito inteligencia artificial
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN / SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Nuestros servicios</p>
+        <h2 class="section-title">Automatizamos los procesos que te roban tiempo</h2>
+        <p class="section-subtitle">
+          Diseñamos e implementamos soluciones de IA y automatización a medida,
+          integradas en los sistemas que ya usas.
+        </p>
+      </div>
+      <!-- WhatsApp Bot — Hero card full width -->
+      <a href="whatsapp-bot.html" class="service-card service-card--wa">
+        <div class="service-card__tag service-card__tag--wa">⭐ Servicio estrella</div>
+        <div class="service-card--wa__inner">
+          <div class="service-card--wa__copy">
+            <div class="service-card__icon">🤖</div>
+            <h3>SecretarIA — Agente de IA para WhatsApp 24hs</h3>
+            <p>Tu negocio responde consultas a cualquier hora: envía precios, toma pedidos y registra turnos mientras vos te enfocás en crecer. Un agente de IA que entiende tu negocio y atiende por vos.</p>
+            <ul class="service-card__list">
+              <li>Responde instantáneamente a toda hora</li>
+              <li>Envía precios, toma pedidos y agenda turnos</li>
+              <li>Habla como vos, entiende tu negocio</li>
+              <li>Nunca más perdés una venta por no responder</li>
+            </ul>
+            <span class="service-card--wa__cta">Ver servicio completo →</span>
+          </div>
+          <div class="service-card--wa__mockup" aria-hidden="true">
+            <div class="mini-chat">
+              <div class="mini-msg mini-msg--in">Hola, ¿tienen turno para mañana?</div>
+              <div class="mini-msg mini-msg--out">¡Hola! Sí, tenemos a las 10hs y 16hs. ¿Cuál preferís? 📅</div>
+              <div class="mini-msg mini-msg--in">A las 10hs!</div>
+              <div class="mini-msg mini-msg--out">¡Listo! Turno confirmado ✓</div>
+              <div class="mini-chat__label">
+                <span class="pulse pulse--wa" style="width:6px;height:6px;"></span>
+                respondiendo 24hs
+              </div>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <div class="services__grid">
+        <div class="service-card service-card--featured">
+          <div class="service-card__tag">Más solicitado</div>
+          <div class="service-card__icon">🤖</div>
+          <h3>Agentes de IA</h3>
+          <p>Agentes autónomos que leen, interpretan y actúan: gestionan emails, responden consultas, clasifican leads y más, sin intervención humana.</p>
+          <ul class="service-card__list">
+            <li>Atención al cliente 24/7</li>
+            <li>Calificación automática de leads</li>
+            <li>Gestión de inbox y respuestas</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">⚙️</div>
+          <h3>Automatización de procesos</h3>
+          <p>Conectamos tus herramientas (CRM, ERP, hojas de cálculo, correo) y automatizamos los flujos que hoy hacen personas.</p>
+          <ul class="service-card__list">
+            <li>Integración entre sistemas</li>
+            <li>Flujos de aprobación automáticos</li>
+            <li>Reportes y dashboards en tiempo real</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">📊</div>
+          <h3>IA aplicada a datos</h3>
+          <p>Extraemos valor de tus datos con modelos de IA que predicen, clasifican y recomiendan para tomar mejores decisiones.</p>
+          <ul class="service-card__list">
+            <li>Análisis predictivo</li>
+            <li>Segmentación de clientes</li>
+            <li>Detección de oportunidades</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">💬</div>
+          <h3>Chatbots y asistentes internos</h3>
+          <p>Desplegamos asistentes inteligentes para tu equipo o tus clientes, entrenados con el conocimiento de tu empresa.</p>
+          <ul class="service-card__list">
+            <li>Base de conocimiento IA</li>
+            <li>Onboarding automatizado</li>
+            <li>Soporte interno inteligente</li>
+          </ul>
+        </div>
+      </div><!-- /services__grid -->
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="process" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Nuestro proceso</p>
+        <h2 class="section-title">De la idea a la automatización en funcionamiento</h2>
+        <p class="section-subtitle">Un proceso estructurado para garantizar resultados reales, no promesas.</p>
+      </div>
+      <div class="process__steps">
+        <div class="process__step">
+          <div class="process__step-number">01</div>
+          <div class="process__step-content">
+            <h3>Diagnóstico de procesos</h3>
+            <p>Analizamos tu operación actual, identificamos los mayores puntos de fricción y calculamos el impacto real de automatizarlos.</p>
+          </div>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__step-number">02</div>
+          <div class="process__step-content">
+            <h3>Diseño de la solución</h3>
+            <p>Diseñamos la arquitectura de automatización a medida, seleccionamos las herramientas adecuadas y presentamos el plan con ROI estimado.</p>
+          </div>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__step-number">03</div>
+          <div class="process__step-content">
+            <h3>Implementación y pruebas</h3>
+            <p>Desarrollamos e integramos la solución en tu stack actual. Probamos exhaustivamente antes de activar en producción.</p>
+          </div>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <div class="process__step-number">04</div>
+          <div class="process__step-content">
+            <h3>Lanzamiento y soporte</h3>
+            <p>Activamos la automatización, capacitamos a tu equipo y ofrecemos soporte continuo para optimizar y escalar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section class="results" id="resultados">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Resultados</p>
+        <h2 class="section-title">Lo que cambia cuando automatizás tus procesos con IA</h2>
+      </div>
+      <div class="results__grid">
+        <div class="result-card">
+          <div class="result-card__before">
+            <span class="result-card__label">Antes</span>
+            <p>Tu equipo pasa 3 horas diarias copiando datos entre sistemas y enviando emails de seguimiento.</p>
+          </div>
+          <div class="result-card__arrow">→</div>
+          <div class="result-card__after">
+            <span class="result-card__label">Después</span>
+            <p>Un agente de IA lo hace en segundos, sin errores, en cuanto ocurre el evento disparador.</p>
+          </div>
+        </div>
+        <div class="result-card">
+          <div class="result-card__before">
+            <span class="result-card__label">Antes</span>
+            <p>Los leads entran y tardan horas o días en recibir respuesta. Muchos se enfrían antes de hablar con ventas.</p>
+          </div>
+          <div class="result-card__arrow">→</div>
+          <div class="result-card__after">
+            <span class="result-card__label">Después</span>
+            <p>Cada lead recibe respuesta personalizada en minutos, es calificado automáticamente y asignado al vendedor correcto.</p>
+          </div>
+        </div>
+        <div class="result-card">
+          <div class="result-card__before">
+            <span class="result-card__label">Antes</span>
+            <p>Para escalar necesitas contratar más personas que hagan lo mismo, aumentando costos linealmente.</p>
+          </div>
+          <div class="result-card__arrow">→</div>
+          <div class="result-card__after">
+            <span class="result-card__label">Después</span>
+            <p>Las automatizaciones escalan sin costo adicional. Tu equipo crece en impacto, no en tareas manuales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA CENTRAL -->
+  <section class="cta-banner">
+    <div class="cta-banner__glow"></div>
+    <div class="container cta-banner__inner">
+      <h2>¿Listo para que tu empresa trabaje más inteligente?</h2>
+      <p>Hablemos 30 minutos. Te mostramos qué procesos podríamos automatizar en tu empresa y cuánto tiempo y dinero recuperarías.</p>
+      <a href="#contacto" class="btn btn--primary btn--lg">Agenda una llamada gratuita</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <p class="section-tag">Contacto</p>
+        <h2>Contános sobre tu empresa</h2>
+        <p>Analizamos tu caso y te decimos exactamente qué podríamos automatizar y qué impacto esperamos. Sin compromiso.</p>
+        <div class="contact__items">
+          <div class="contact__item">
+            <span>📧</span>
+            <span>hola@tuagencia.ai</span>
+          </div>
+          <div class="contact__item">
+            <span>💬</span>
+            <span>Respuesta en menos de 24 horas</span>
+          </div>
+          <div class="contact__item">
+            <span>🌍</span>
+            <span>Trabajamos con empresas en toda Latinoamérica y España</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm">
+        <div class="form-group">
+          <label for="nombre">Nombre y empresa</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Juan García — Empresa SRL" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email de trabajo</label>
+          <input type="email" id="email" name="email" placeholder="juan@empresa.com" required />
+        </div>
+        <div class="form-group">
+          <label for="tamanio">Tamaño de equipo</label>
+          <select id="tamanio" name="tamanio" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="1-10">1 – 10 personas</option>
+            <option value="10-50">10 – 50 personas</option>
+            <option value="50-200">50 – 200 personas</option>
+            <option value="200+">Más de 200</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">¿Qué procesos querés automatizar?</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: Responder consultas, consolidar pagos, seguimiento de clientes, reportes semanales..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="contactSubmit">
+          <span class="btn__text">Enviar mensaje</span>
+          <span class="btn__loader" aria-hidden="true"></span>
+        </button>
+        <p class="form__note">Sin spam. Sin presión. Sólo una conversación honesta.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+        <p>Automatizamos tu operación para que puedas enfocarte en crecer.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#problemas">Para quién</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

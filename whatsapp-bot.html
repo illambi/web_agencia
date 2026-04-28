@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecretarIA — Tu agente de WhatsApp 24hs</title>
+  <meta name="description" content="Automatizá tu WhatsApp y nunca más pierdas un cliente por no responder a tiempo. Tu negocio responde 24hs: envía precios, toma pedidos, registra turnos. Funciona mientras dormís." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="whatsapp-bot.css" />
+  <link rel="stylesheet" href="visuals.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+      <ul class="nav__links">
+        <li><a href="#problema">El problema</a></li>
+        <li><a href="#solucion">La solución</a></li>
+        <li><a href="#funciona">Cómo funciona</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn--wa nav__cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Potenciá tu WhatsApp
+      </a>
+      <button class="nav__toggle" aria-label="Menú" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#problema">El problema</a>
+      <a href="#solucion">La solución</a>
+      <a href="#funciona">Cómo funciona</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto" class="btn btn--wa">Potenciá tu WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="wa-hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="wa-hero__glow"></div>
+    </div>
+    <div class="container wa-hero__inner">
+      <!-- TEXT -->
+      <div class="wa-hero__text">
+        <div class="hero__badge">
+          <span class="pulse pulse--wa"></span>
+          SecretarIA — Tu agente de WhatsApp 24hs
+        </div>
+        <h1 class="wa-hero__title">
+          Cada mensaje sin respuesta<br/>es una venta que se va.<br/>
+          Tu WhatsApp no puede <span class="gradient-text--wa">dormir.</span>
+        </h1>
+        <p class="wa-hero__subtitle">
+          Tu WhatsApp suena a las 11 de la noche, un domingo o mientras estás en el dentista.
+          El cliente espera. Si no responde nadie en los próximos minutos… se va a la competencia.
+        </p>
+        <div class="wa-hero__actions">
+          <a href="#contacto" class="btn btn--wa btn--lg">Potenciá tu WhatsApp</a>
+          <a href="#funciona" class="btn btn--ghost btn--lg">Ver cómo funciona</a>
+        </div>
+      </div>
+
+      <!-- PHONE MOCKUP -->
+      <div class="wa-hero__visual">
+        <div class="phone-wrap">
+          <div class="phone-frame">
+            <div class="phone-frame__notch"></div>
+            <div class="phone-frame__screen">
+              <div class="wa-mockup">
+                <div class="wa-mockup__header">
+                  <div class="wa-mockup__avatar">A</div>
+                  <div class="wa-mockup__info">
+                    <span class="wa-mockup__name">Tu Negocio</span>
+                    <span class="wa-mockup__status">en línea</span>
+                  </div>
+                </div>
+                <div class="wa-mockup__chat">
+                  <div class="wa-msg wa-msg--in">
+                    <p>Hola! cuánto sale el servicio de instalación?</p>
+                    <span>23:47</span>
+                  </div>
+                  <div class="wa-msg wa-msg--in">
+                    <p>y tienen disponibilidad para mañana?</p>
+                    <span>23:47</span>
+                  </div>
+                  <div class="wa-msg wa-msg--out">
+                    <p>¡Hola! 👋 El servicio sale $8.500. Tenemos turno mañana a las 10hs o 16hs. ¿Cuál te viene mejor?</p>
+                    <span>23:47 ✓✓</span>
+                  </div>
+                  <div class="wa-msg wa-msg--in">
+                    <p>a las 10hs!</p>
+                    <span>23:48</span>
+                  </div>
+                  <div class="wa-msg wa-msg--out">
+                    <p>¡Listo! Turno confirmado para mañana a las 10hs 🗓️</p>
+                    <span>23:48 ✓✓</span>
+                  </div>
+                </div>
+                <div class="wa-mockup__label">
+                  <span class="pulse pulse--wa"></span>
+                  Agente de IA — 23:47 hs
+                </div>
+              </div>
+            </div>
+            <div class="phone-frame__home"></div>
+          </div>
+          <!-- Floating badges -->
+          <div class="phone-notification">
+            <span class="pulse pulse--wa" style="width:7px;height:7px;flex-shrink:0;"></span>
+            Respondió en 3 segundos
+          </div>
+          <div class="phone-revenue">
+            <span style="font-size:1.4rem;">💬</span>
+            <div class="phone-revenue__data">
+              <span class="phone-revenue__number">+340</span>
+              <span class="phone-revenue__label">ventas este mes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="wa-pain" id="problema">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">El problema real</p>
+        <h2 class="section-title">¿Tenés muchas consultas, pero no llegás a responder a tiempo?</h2>
+        <p class="section-subtitle">
+          Cada consulta que no respondés a tiempo es un cliente que ya no vuelve.
+          Y mientras vos dormís, cocinás o atendés otro trabajo, tu WhatsApp sigue sonando.
+        </p>
+      </div>
+      <div class="pain__grid">
+        <div class="pain-card pain-card--red">
+          <div class="pain-card__icon">⏰</div>
+          <h3>No alcanza el tiempo para todo</h3>
+          <p>Atender el negocio, producir, administrar y encima responder WhatsApp todo el día. Algo siempre queda sin respuesta — y generalmente es el cliente nuevo.</p>
+        </div>
+        <div class="pain-card pain-card--red">
+          <div class="pain-card__icon">🕐</div>
+          <h3>Los clientes no esperan</h3>
+          <p>El 78% de los clientes elige al proveedor que responde primero. Si tardás más de 5 minutos, la probabilidad de cerrar la venta cae un 80%.</p>
+        </div>
+        <div class="pain-card pain-card--red">
+          <div class="pain-card__icon">😴</div>
+          <h3>Tu negocio duerme, el cliente no</h3>
+          <p>Las consultas llegan a toda hora: noches, fines de semana, feriados. Mientras vos descansás, hay alguien que quiere comprar y no recibe respuesta.</p>
+        </div>
+      </div>
+      <div class="pain__cta">
+        <p class="pain__question">
+          ¿Cuánto tiempo perdés por día respondiendo mensajes que podría responder un agente de IA?
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCIÓN -->
+  <section class="wa-solution" id="solucion">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">La solución</p>
+        <h2 class="section-title">Un agente de IA que responde como vos,<br/>entiende tu negocio y trabaja 24hs</h2>
+        <p class="section-subtitle">
+          No es un agente genérico con respuestas fijas. Es un asistente con IA entrenado
+          con la información de tu negocio: tus precios, tus servicios, tu forma de hablar.
+        </p>
+      </div>
+      <div class="solution__grid">
+        <div class="solution-feature">
+          <div class="solution-feature__icon">💬</div>
+          <div>
+            <h3>Responde como vos</h3>
+            <p>Lo entrenamos con tu tono, tu vocabulario y la información de tu negocio. Tus clientes no van a notar que es un agente de IA.</p>
+          </div>
+        </div>
+        <div class="solution-feature">
+          <div class="solution-feature__icon">📋</div>
+          <div>
+            <h3>Envía precios y catálogo</h3>
+            <p>Cuando un cliente pregunta por un servicio o producto, el agente responde con la información correcta al instante.</p>
+          </div>
+        </div>
+        <div class="solution-feature">
+          <div class="solution-feature__icon">📅</div>
+          <div>
+            <h3>Registra turnos y reservas</h3>
+            <p>Consulta disponibilidad, ofrece horarios y confirma la cita. El turno queda agendado sin que toques el teléfono.</p>
+          </div>
+        </div>
+        <div class="solution-feature">
+          <div class="solution-feature__icon">🛒</div>
+          <div>
+            <h3>Toma pedidos completos</h3>
+            <p>Guía al cliente por el proceso de compra, recoge todos los datos y te pasa el pedido listo para procesar.</p>
+          </div>
+        </div>
+        <div class="solution-feature">
+          <div class="solution-feature__icon">🔀</div>
+          <div>
+            <h3>Deriva a humano cuando hace falta</h3>
+            <p>Si la consulta es compleja o el cliente lo pide, el agente avisa y transfiere la conversación a una persona de tu equipo.</p>
+          </div>
+        </div>
+        <div class="solution-feature">
+          <div class="solution-feature__icon">📊</div>
+          <div>
+            <h3>Reportes de conversaciones</h3>
+            <p>Sabés cuántas consultas recibiste, qué preguntaron, cuántas ventas se cerraron y en qué horarios hay más actividad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="wa-how" id="funciona">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Cómo funciona</p>
+        <h2 class="section-title">De cero a tu agente de IA activo en 7 días</h2>
+        <p class="section-subtitle">No necesitás saber de tecnología. Nosotros nos encargamos de todo.</p>
+      </div>
+      <div class="how__steps">
+        <div class="how__step">
+          <div class="how__step-num">01</div>
+          <div class="how__step-body">
+            <h3>Nos contás tu negocio</h3>
+            <p>Una llamada de 30 minutos donde te hacemos preguntas sobre tus servicios, precios, horarios y cómo querés que hable el agente.</p>
+          </div>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step">
+          <div class="how__step-num">02</div>
+          <div class="how__step-body">
+            <h3>Entrenamos el agente</h3>
+            <p>Cargamos toda la información de tu negocio en el asistente de IA y diseñamos los flujos de conversación más importantes.</p>
+          </div>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step">
+          <div class="how__step-num">03</div>
+          <div class="how__step-body">
+            <h3>Lo probamos juntos</h3>
+            <p>Te mostramos el agente en funcionamiento, lo ajustamos según tu feedback hasta que quede exactamente como lo imaginaste.</p>
+          </div>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step">
+          <div class="how__step-num">04</div>
+          <div class="how__step-body">
+            <h3>Lo activamos en tu WhatsApp</h3>
+            <p>Conectamos el agente a tu número de WhatsApp Business. A partir de ese momento, tu negocio responde 24 horas los 365 días del año.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARATIVA ANTES / DESPUÉS -->
+  <section class="wa-compare">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">El antes y el después</p>
+        <h2 class="section-title">Tu negocio, transformado</h2>
+      </div>
+      <div class="compare__grid">
+        <div class="compare__col compare__col--before">
+          <div class="compare__col-header">
+            <span>😓</span> Sin el agente de IA
+          </div>
+          <ul>
+            <li>Consultas sin responder a las 11 de la noche</li>
+            <li>Clientes que se van a la competencia</li>
+            <li>Horas de tu día perdidas respondiendo manualmente</li>
+            <li>Vos pendiente del teléfono en vez de hacer crecer tu negocio</li>
+            <li>Turnos perdidos por falta de seguimiento</li>
+            <li>Sin idea de cuántas consultas llegaron</li>
+          </ul>
+        </div>
+        <div class="compare__col compare__col--after">
+          <div class="compare__col-header">
+            <span>🚀</span> Con el agente de IA
+          </div>
+          <ul>
+            <li>Respuesta instantánea a cualquier hora</li>
+            <li>Clientes atendidos antes de pensar en la competencia</li>
+            <li>Horas liberadas para enfocarte en lo que importa</li>
+            <li>Vos enfocado en crecer, no en el teléfono</li>
+            <li>Turnos confirmados automáticamente</li>
+            <li>Reportes diarios de consultas y ventas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="wa-faq" id="preguntas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Preguntas frecuentes</p>
+        <h2 class="section-title">Lo que nos preguntan siempre</h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>¿Se nota que es un agente de IA?</summary>
+          <p>Depende de cómo lo configuremos. Lo entrenamos con tu tono y vocabulario real. La mayoría de los clientes no lo notan, especialmente en conversaciones de consulta o reserva. Para casos complejos, el agente avisa y transfiere a una persona.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Necesito cambiar mi número de WhatsApp?</summary>
+          <p>No. Conectamos el agente a tu número actual de WhatsApp Business. Si todavía usás WhatsApp personal, te ayudamos a migrar a Business sin perder tu historial ni tus contactos.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo seguir respondiendo yo también?</summary>
+          <p>Sí, siempre. El agente y vos pueden coexistir en el mismo número. Podés tomar el control de una conversación en cualquier momento y el agente la retoma cuando terminás.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué pasa si cambian mis precios o servicios?</summary>
+          <p>Actualizamos la información del agente con vos. Dependiendo del plan, podés hacerlo vos mismo desde un panel, o nosotros lo hacemos por vos en el mismo día.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Funciona para cualquier tipo de negocio?</summary>
+          <p>Sí. Lo implementamos para gastronomía, servicios profesionales, comercios, clínicas, peluquerías, gimnasios, inmobiliarias y más. Si tu negocio recibe consultas por WhatsApp, el agente te sirve.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cuánto tiempo lleva implementarlo?</summary>
+          <p>Entre 5 y 7 días hábiles desde el primer contacto hasta el agente activo en tu WhatsApp. Negocios con flujos más complejos pueden llevar hasta 2 semanas.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / CTA FINAL -->
+  <section class="wa-contact" id="contacto">
+    <div class="wa-contact__bg"></div>
+    <div class="container wa-contact__inner">
+      <div class="wa-contact__copy">
+        <p class="section-tag">Empezá hoy</p>
+        <h2>Tu negocio merece responder<br/>las 24 horas del día</h2>
+        <p>Dejanos tus datos y en menos de 24hs te contactamos para mostrarte cómo quedaría el agente de IA para tu negocio específico. Sin compromiso.</p>
+        <div class="wa-contact__trust">
+          <div class="trust-item"><span>✓</span> Sin contratos largos</div>
+          <div class="trust-item"><span>✓</span> Implementación en 7 días</div>
+          <div class="trust-item"><span>✓</span> Soporte incluido</div>
+        </div>
+      </div>
+      <form class="contact__form wa-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="nombre">Tu nombre y negocio</label>
+          <input type="text" id="nombre" name="nombre" placeholder="María López — Peluquería María" required />
+        </div>
+        <div class="form-group">
+          <label for="whatsapp">Tu WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="+54 9 11 1234-5678" required />
+        </div>
+        <div class="form-group">
+          <label for="rubro">Rubro de tu negocio</label>
+          <select id="rubro" name="rubro" required>
+            <option value="" disabled selected>Seleccioná tu rubro</option>
+            <option value="gastronomia">Gastronomía / Delivery</option>
+            <option value="salud">Salud / Clínica / Estética</option>
+            <option value="comercio">Comercio / Tienda</option>
+            <option value="servicios">Servicios profesionales</option>
+            <option value="inmobiliaria">Inmobiliaria</option>
+            <option value="educacion">Educación / Academia</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="consultas">¿Cuántas consultas por WhatsApp recibís por día?</label>
+          <select id="consultas" name="consultas" required>
+            <option value="" disabled selected>Seleccioná una opción</option>
+            <option value="1-10">Menos de 10</option>
+            <option value="10-30">Entre 10 y 30</option>
+            <option value="30-50">Entre 30 y 50</option>
+            <option value="50+">Más de 50</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--wa btn--full">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span class="btn__text">Potenciá tu WhatsApp</span>
+          <span class="btn__loader" aria-hidden="true"></span>
+        </button>
+        <p class="form__note">Te respondemos en menos de 24hs. Sin spam, sin presión.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+        <p>Automatizamos tu operación para que puedas enfocarte en crecer.</p>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">Inicio</a>
+        <a href="#problema">El problema</a>
+        <a href="#solucion">La solución</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="whatsapp-bot.js"></script>
+</body>
+</html>
