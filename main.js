@@ -52,9 +52,20 @@ document.querySelectorAll('.problems__grid, .services__grid, .results__grid').fo
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
   const submitBtn = document.getElementById('contactSubmit');
+  const formError = document.getElementById('formError');
+
+  function showFormError(msg) {
+    formError.textContent = msg;
+    formError.classList.add('visible');
+  }
+
+  function hideFormError() {
+    formError.classList.remove('visible');
+  }
 
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
+    hideFormError();
     if (!contactForm.checkValidity()) { contactForm.reportValidity(); return; }
 
     submitBtn.classList.add('loading');
@@ -71,18 +82,18 @@ if (contactForm) {
         contactForm.innerHTML = `
           <div style="text-align:center;padding:48px 24px;display:flex;flex-direction:column;align-items:center;gap:16px;">
             <div style="font-size:3rem;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);border-radius:50%;width:80px;height:80px;display:flex;align-items:center;justify-content:center;">✓</div>
-            <h3 style="font-size:1.3rem;font-weight:700;">¡Mensaje recibido!</h3>
+            <h3 style="font-size:1.3rem;font-weight:700;">Mensaje recibido</h3>
             <p style="color:var(--color-muted);font-size:0.95rem;max-width:320px;line-height:1.6;">Te respondemos en menos de 24 horas para coordinar una llamada.</p>
           </div>`;
       } else {
         submitBtn.classList.remove('loading');
         submitBtn.disabled = false;
-        alert('Hubo un error al enviar. Por favor intentá de nuevo.');
+        showFormError('No se pudo enviar el mensaje. Por favor intentá de nuevo.');
       }
     } catch {
       submitBtn.classList.remove('loading');
       submitBtn.disabled = false;
-      alert('Hubo un error al enviar. Por favor intentá de nuevo.');
+      showFormError('Error de conexión. Verificá tu internet e intentá de nuevo.');
     }
   });
 }
@@ -157,6 +168,23 @@ if (prob3 && msg3) {
     msg3.classList.toggle('visible', prob3.checked);
   });
 }
+
+// --- Active nav link tracking ---
+const navSections = document.querySelectorAll('section[id]');
+const navAnchors = document.querySelectorAll('.nav__links a[href^="#"]');
+
+const activeSectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.getAttribute('id');
+      navAnchors.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+      });
+    }
+  });
+}, { threshold: 0.35, rootMargin: '-80px 0px -40% 0px' });
+
+navSections.forEach(section => activeSectionObserver.observe(section));
 
 // --- Smooth scroll for anchor links ---
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {

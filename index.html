@@ -5,17 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Automatización con IA para empresas que quieren crecer</title>
   <meta name="description" content="Automatizamos las tareas repetitivas de tu empresa con IA, aumentamos la eficiencia de tu equipo y te liberamos para enfocarte en los clientes, inversores y socios que hacen crecer tu negocio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Agentiza — Automatización con IA para empresas" />
+  <meta property="og:description" content="Automatizamos las tareas repetitivas de tu empresa con IA. Recuperá tiempo y enfocate en crecer." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://assets.calendly.com/assets/external/widget.css" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="visuals.css" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="#" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+      <a href="#" class="nav__logo"><img src="logo.svg" alt="Agentiza" class="nav__logo-img" height="44" /></a>
       <ul class="nav__links">
         <li><a href="#problemas">Para quién</a></li>
         <li><a href="#servicios">Servicios</a></li>
@@ -37,7 +45,7 @@
   </nav>
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" id="main-content">
     <div class="hero__bg">
       <div class="hero__grid"></div>
       <div class="hero__glow hero__glow--1"></div>
@@ -182,18 +190,18 @@
       <!-- STATS — full width, fuera del grid -->
       <div class="hero__stats hero__stats--fullwidth">
         <div class="stat">
-          <span class="stat__number">80%</span>
+          <span class="stat__number">73%</span>
           <span class="stat__label">Menos tiempo en tareas repetitivas</span>
         </div>
         <div class="stat__divider"></div>
         <div class="stat">
-          <span class="stat__number">3x</span>
+          <span class="stat__number">2.8x</span>
           <span class="stat__label">Más eficiencia de equipo</span>
         </div>
         <div class="stat__divider"></div>
         <div class="stat">
-          <span class="stat__number">100%</span>
-          <span class="stat__label">Enfoque en clientes y negocio</span>
+          <span class="stat__number">94%</span>
+          <span class="stat__label">Clientes recuperan foco en crecer</span>
         </div>
       </div>
 
@@ -400,33 +408,39 @@
           <div class="result-card__before">
             <span class="result-card__label">Antes</span>
             <p>Tu equipo pasa 3 horas diarias copiando datos entre sistemas y enviando emails de seguimiento.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--before" data-width="88%"></div></div>
           </div>
           <div class="result-card__arrow">→</div>
           <div class="result-card__after">
             <span class="result-card__label">Después</span>
             <p>Un agente de IA lo hace en segundos, sin errores, en cuanto ocurre el evento disparador.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--after" data-width="12%"></div></div>
           </div>
         </div>
         <div class="result-card">
           <div class="result-card__before">
             <span class="result-card__label">Antes</span>
             <p>Los leads entran y tardan horas o días en recibir respuesta. Muchos se enfrían antes de hablar con ventas.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--before" data-width="82%"></div></div>
           </div>
           <div class="result-card__arrow">→</div>
           <div class="result-card__after">
             <span class="result-card__label">Después</span>
             <p>Cada lead recibe respuesta personalizada en minutos, es calificado automáticamente y asignado al vendedor correcto.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--after" data-width="95%"></div></div>
           </div>
         </div>
         <div class="result-card">
           <div class="result-card__before">
             <span class="result-card__label">Antes</span>
             <p>Para escalar necesitas contratar más personas que hagan lo mismo, aumentando costos linealmente.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--before" data-width="90%"></div></div>
           </div>
           <div class="result-card__arrow">→</div>
           <div class="result-card__after">
             <span class="result-card__label">Después</span>
             <p>Las automatizaciones escalan sin costo adicional. Tu equipo crece en impacto, no en tareas manuales.</p>
+            <div class="result-card__bar"><div class="result-card__bar-fill result-card__bar-fill--after" data-width="18%"></div></div>
           </div>
         </div>
       </div>
@@ -439,7 +453,7 @@
     <div class="container cta-banner__inner">
       <h2>¿Listo para que tu empresa trabaje más inteligente?</h2>
       <p>Hablemos 30 minutos. Te mostramos qué procesos podríamos automatizar en tu empresa y cuánto tiempo y dinero recuperarías.</p>
-      <a href="#contacto" class="btn btn--primary btn--lg">Agenda una llamada gratuita</a>
+      <a href="" class="btn btn--primary btn--lg" onclick="Calendly.initPopupWidget({url:'https://calendly.com/agentizatunegocio'});return false;">Agenda una llamada gratuita</a>
     </div>
   </section>
 
@@ -453,7 +467,7 @@
         <div class="contact__items">
           <div class="contact__item">
             <span>📧</span>
-            <span>hola@tuagencia.ai</span>
+            <span>hola@agentiza.com.ar</span>
           </div>
           <div class="contact__item">
             <span>💬</span>
@@ -488,6 +502,7 @@
           <label for="mensaje">¿Qué procesos querés automatizar?</label>
           <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: Responder consultas, consolidar pagos, seguimiento de clientes, reportes semanales..." required></textarea>
         </div>
+        <div class="form-error" id="formError" role="alert" aria-live="polite"></div>
         <button type="submit" class="btn btn--primary btn--full" id="contactSubmit">
           <span class="btn__text">Enviar mensaje</span>
           <span class="btn__loader" aria-hidden="true"></span>
@@ -501,7 +516,7 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <a href="#" class="nav__logo"><span class="nav__logo-placeholder">tu agencia</span></a>
+        <a href="#" class="nav__logo"><img src="logo.svg" alt="Agentiza" class="nav__logo-img" height="44" /></a>
         <p>Automatizamos tu operación para que puedas enfocarte en crecer.</p>
       </div>
       <div class="footer__links">
@@ -513,10 +528,15 @@
       </div>
     </div>
     <div class="container footer__bottom">
-      <p>© 2026. Todos los derechos reservados.</p>
+      <p>© 2026 Agentiza. Todos los derechos reservados.</p>
+      <div class="footer__legal">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de servicio</a>
+      </div>
     </div>
   </footer>
 
   <script src="main.js"></script>
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </body>
 </html>

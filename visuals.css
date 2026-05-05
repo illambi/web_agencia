@@ -69,10 +69,10 @@
 }
 
 .dashboard {
-  background: rgba(13, 20, 36, 0.85);
+  background: rgba(16, 13, 9, 0.88);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  border: 1px solid rgba(217, 119, 6, 0.25);
   border-radius: 20px;
   overflow: hidden;
   width: 100%;
@@ -139,7 +139,7 @@
   top: 0; left: 0; right: 0;
   height: 2px;
 }
-.d-metric--purple::before { background: linear-gradient(90deg, #6366f1, #818cf8); }
+.d-metric--purple::before { background: linear-gradient(90deg, #d97706, #f59e0b); }
 .d-metric--cyan::before   { background: linear-gradient(90deg, #06b6d4, #22d3ee); }
 .d-metric--green::before  { background: linear-gradient(90deg, #10b981, #34d399); }
 .d-metric--amber::before  { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
@@ -201,7 +201,7 @@
   overflow: hidden;
   flex-shrink: 0;
 }
-.flow-node__icon--purple { background: rgba(99,102,241,0.2); }
+.flow-node__icon--purple { background: rgba(217,119,6,0.2); }
 .flow-node__icon--cyan   { background: rgba(6,182,212,0.2); }
 .flow-node__icon--green  { background: rgba(16,185,129,0.2); }
 .flow-node__icon--amber  { background: rgba(245,158,11,0.2); }
@@ -297,8 +297,8 @@
   position: absolute;
   top: 20px;
   right: -20px;
-  background: rgba(99,102,241,0.12);
-  border: 1px solid rgba(99,102,241,0.3);
+  background: rgba(217,119,6,0.12);
+  border: 1px solid rgba(217,119,6,0.3);
   backdrop-filter: blur(12px);
   border-radius: 12px;
   padding: 10px 14px;
@@ -307,7 +307,7 @@
   gap: 8px;
   font-size: 0.75rem;
   font-weight: 600;
-  color: #818cf8;
+  color: #f59e0b;
   box-shadow: 0 8px 32px rgba(0,0,0,0.3);
   animation: floatBadge2 4s ease-in-out infinite;
   white-space: nowrap;
@@ -334,7 +334,7 @@
 }
 .problem-card:nth-child(1)::before { background: linear-gradient(90deg, #f87171, #fb923c); }
 .problem-card:nth-child(2)::before { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
-.problem-card:nth-child(3)::before { background: linear-gradient(90deg, #818cf8, #06b6d4); }
+.problem-card:nth-child(3)::before { background: linear-gradient(90deg, #d97706, #f59e0b); }
 
 .problem-card__icon {
   width: 52px; height: 52px;
@@ -448,8 +448,8 @@
   position: absolute;
   bottom: 60px;
   left: -56px;
-  background: rgba(99,102,241,0.12);
-  border: 1px solid rgba(99,102,241,0.3);
+  background: rgba(217,119,6,0.12);
+  border: 1px solid rgba(217,119,6,0.3);
   backdrop-filter: blur(12px);
   border-radius: 12px;
   padding: 12px 14px;
@@ -463,7 +463,7 @@
 .phone-revenue__number {
   font-size: 1rem;
   font-weight: 800;
-  color: #818cf8;
+  color: #f59e0b;
   line-height: 1;
 }
 .phone-revenue__label {
