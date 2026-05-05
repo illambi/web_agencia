@@ -72,7 +72,7 @@ if (contactForm) {
     submitBtn.disabled = true;
 
     try {
-      const res = await fetch('https://formspree.io/f/xeepwejy', {
+      const res = await fetch('https://formspree.io/f/xnjwdrpb', {
         method: 'POST',
         headers: { 'Accept': 'application/json' },
         body: new FormData(contactForm)
